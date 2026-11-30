@@ -3,44 +3,109 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mp4 to Mp3 - حوّل الفيديو إلى صوت على أندرويد</title>
-<meta name="description" content="تطبيق أندرويد صغير يحوّل أي فيديو إلى ملف MP3 بدون إنترنت. مجاني وخفيف.">
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:#0f172a;color:#e2e8f0;line-height:1.7}
-.wrap{max-width:720px;margin:0 auto;padding:28px 20px}
-.logo{width:84px;height:84px;border-radius:20px;background:linear-gradient(135deg,#22d3ee,#6366f1);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;color:#0f172a;margin:20px auto 12px}
-h1{text-align:center;font-size:2rem;margin:.2em 0}p.sub{text-align:center;color:#94a3b8;margin-top:0}
-.btn{display:block;width:fit-content;margin:26px auto 8px;background:#22d3ee;color:#0f172a;font-weight:700;font-size:1.15rem;padding:14px 34px;border-radius:12px;text-decoration:none}
-.meta{text-align:center;color:#94a3b8;font-size:.9rem}
-.card{background:#1e293b;border-radius:14px;padding:18px 22px;margin:22px 0}
-.card h2{margin-top:0;font-size:1.15rem;color:#67e8f9}ul,ol{padding-inline-start:22px;margin:0}li{margin:6px 0}
-footer{text-align:center;color:#64748b;font-size:.8rem;margin-top:30px}
-code{direction:ltr;unicode-bidi:embed;background:#0f172a;padding:2px 6px;border-radius:6px;font-size:.8rem;word-break:break-all}
+<title>Mp4 to Mp3 - تطبيق أندرويد لتحويل الفيديو إلى MP3 بدون إنترنت</title>
+<meta name="description" content="Mp4 to Mp3: تطبيق أندرويد مجاني وخفيف يحوّل فيديوهات MP4 إلى ملفات MP3 داخل الهاتف، بدون إنترنت وبدون جمع بيانات.">
+<style>img,table{max-width:100%}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:#0b1220;color:#e2e8f0;line-height:1.75}
+a{color:#67e8f9}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:#0b1220ee;backdrop-filter:blur(6px);border-bottom:1px solid #1e293b;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;flex-wrap:wrap}
+nav b{font-size:1.05rem}nav div{display:flex;flex-wrap:wrap;gap:2px 14px}nav div a{color:#94a3b8;text-decoration:none;font-size:.92rem}nav div a:hover{color:#fff}
+.hero{text-align:center;padding:56px 0 36px;background:radial-gradient(ellipse at top,#1e2b52 0,#0b1220 65%)}
+.logo{width:92px;height:92px;border-radius:22px;background:linear-gradient(135deg,#22d3ee,#6366f1);display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;color:#0b1220;margin:0 auto 14px}
+h1{font-size:2.3rem;margin:.1em 0}.hero p{color:#a5b4cc;max-width:560px;margin:.4em auto}
+.btn{display:inline-block;margin:22px 6px 8px;background:#22d3ee;color:#0b1220;font-weight:700;font-size:1.1rem;padding:14px 36px;border-radius:12px;text-decoration:none}
+.btn.alt{background:transparent;border:1px solid #334155;color:#e2e8f0}
+.meta{color:#7c8aa5;font-size:.88rem}
+section{padding:34px 0}section h2{font-size:1.5rem;margin:0 0 18px;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:#111c33;border:1px solid #1e293b;border-radius:14px;padding:18px 20px}
+.card h3{margin:0 0 6px;font-size:1.05rem;color:#67e8f9}.card p{margin:0;color:#b6c2d9;font-size:.95rem}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+ol.steps li{counter-increment:s;background:#111c33;border:1px solid #1e293b;border-radius:14px;padding:14px 56px 14px 18px;margin:10px 0;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:auto;right:16px;top:12px;width:28px;height:28px;border-radius:50%;background:#22d3ee;color:#0b1220;font-weight:800;text-align:center;line-height:28px}
+table{width:100%;border-collapse:collapse;background:#111c33;border-radius:14px;overflow:hidden}
+td{padding:11px 16px;border-bottom:1px solid #1e293b;font-size:.94rem}tr:last-child td{border:0}td:first-child{color:#94a3b8;width:38%}
+code{direction:ltr;unicode-bidi:embed;font-size:.78rem;word-break:break-all;color:#cbd5e1}
+details{background:#111c33;border:1px solid #1e293b;border-radius:12px;padding:12px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}details p{margin:.6em 0 0;color:#b6c2d9}
+.note{background:#1c2438;border:1px solid #334155;border-radius:12px;padding:14px 18px;color:#cbd5e1;font-size:.93rem}
+footer{border-top:1px solid #1e293b;text-align:center;color:#64748b;font-size:.82rem;padding:26px 0 40px;margin-top:20px}
 </style>
 </head>
-<body><div class="wrap">
+<body>
+<nav><div class="wrap"><b>Mp4 to Mp3</b><div><a href="#features">المميزات</a><a href="#install">التثبيت</a><a href="#details">المعلومات</a><a href="#faq">أسئلة</a><a href="#privacy">الخصوصية</a><a href="#contact">تواصل</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
 <div class="logo" dir="ltr">MP3</div>
 <h1>Mp4 to Mp3</h1>
-<p class="sub">حوّل أي فيديو إلى MP3 فالتيليفون ديالك، بلا إنترنت</p>
-<a class="btn" href="4-Mp4toMp3.apk" download="Mp4toMp3.apk">تحميل التطبيق (APK)</a>
-<p class="meta">أندرويد 8.0 وما فوق · حوالي 445 KB · مجاني</p>
+<p>حوّل أي فيديو MP4 إلى ملف MP3 داخل هاتفك. بدون إنترنت، بدون حساب، وبدون تتبع.</p>
+<a class="btn" href="4-Mp4toMp3.apk" download="Mp4toMp3.apk">تحميل التطبيق (APK)</a><a class="btn alt" href="#install">كيفاش نثبتو</a>
+<div class="meta">الإصدار 1.0 · أندرويد 8.0 وما فوق · حوالي 445 KB · مجاني</div>
+</div></header>
 
-<div class="card"><h2>شنو كيدير</h2><ul>
-<li>كتختار فيديو من التيليفون، وكيخرج ليك ملف MP3 حقيقي.</li>
-<li>خدام بلا إنترنت، والتطبيق ما كيطلبش إذن الإنترنت.</li>
-<li>الملفات كتتحفظ فـ <b>Music/VideoToAudio</b>.</li>
-<li>جودة 128 kbps (مونو) و192 kbps (ستيريو).</li>
-</ul></div>
+<main class="wrap">
+<section id="features"><h2>المميزات</h2>
+<div class="grid">
+<div class="card"><h3>MP3 حقيقي</h3><p>التحويل كيخرج ملف MP3 كامل (ماشي غير تغيير الامتداد) باستعمال مشفّر LAME.</p></div>
+<div class="card"><h3>بدون إنترنت</h3><p>كلشي كيتدار داخل الهاتف. التطبيق ما كيطلبش إذن الإنترنت أصلا.</p></div>
+<div class="card"><h3>خفيف بزاف</h3><p>أقل من نص ميغابايت، كيتثبت فثواني وما كياخد تقريبا حتى مساحة.</p></div>
+<div class="card"><h3>جودة مناسبة</h3><p>128 kbps للصوت المونو و192 kbps للستيريو.</p></div>
+<div class="card"><h3>ملفاتك فمكان واضح</h3><p>كتتحفظ فمجلد <b>Music/VideoToAudio</b> وكتبان فتطبيق الموسيقى.</p></div>
+<div class="card"><h3>مجاني وبسيط</h3><p>بلا إعلانات، بلا تسجيل، شاشة وحدة وزر واحد.</p></div>
+</div></section>
 
-<div class="card"><h2>كيفاش تثبتو</h2><ol>
-<li>ضغط على زر التحميل فوق.</li>
-<li>إلا ظهر ليك تحذير من Chrome، ضغط على «حفظ على أي حال». هادشي عادي حيت التطبيق ماشي من Google Play.</li>
-<li>حل الملف، وإلا طلب منك أندرويد، فعّل «التثبيت من هاد المصدر».</li>
-<li>حل التطبيق، اختار الفيديو، وتسنى حتى يسالي.</li>
-</ol></div>
+<section id="how"><h2>كيفاش كيخدم</h2>
+<ol class="steps">
+<li>حل التطبيق واختار الفيديو من الهاتف.</li>
+<li>ضغط على التحويل وتسنى حتى يسالي.</li>
+<li>لقا ملف MP3 فمجلد Music/VideoToAudio.</li>
+</ol></section>
 
-<div class="card"><h2>معلومات الملف</h2>
-<p>الحجم: <code>455,221 bytes (445 KB)</code><br>SHA-256: <code>6b588d18c9dae3a2d21db270050f6adf8ca660243f4615439d081b8775ea4ee7</code></p></div>
+<section id="install"><h2>كيفاش تثبتو</h2>
+<ol class="steps">
+<li>ضغط على «تحميل التطبيق (APK)» وصبر حتى يتحمل الملف.</li>
+<li>إلا ظهر ليك تحذير من Chrome، ضغط على «حفظ على أي حال». هادشي عادي حيت التطبيق ماشي فـ Google Play.</li>
+<li>حل الملف المحمّل. إلا طلب منك أندرويد، فعّل «التثبيت من هاد المصدر».</li>
+<li>سالي التثبيت وحل التطبيق.</li>
+</ol>
+<p class="note" style="margin-top:14px">باش تتأكد أن الملف ما تبدلش، قارن SHA-256 ديالو بالقيمة لي تحت فـ«المعلومات التقنية».</p></section>
 
-<footer>© 2026 Mp4 to Mp3</footer>
-</div></body></html>
+<section id="details"><h2>المعلومات التقنية</h2>
+<table>
+<tr><td>اسم التطبيق</td><td>Mp4 to Mp3</td></tr>
+<tr><td>الإصدار</td><td>1.0</td></tr>
+<tr><td>أقل نسخة أندرويد</td><td>8.0 (API 26)</td></tr>
+<tr><td>حجم الملف</td><td>455,221 bytes (حوالي 445 KB)</td></tr>
+<tr><td>معرّف الحزمة</td><td dir="ltr" style="text-align:right">com.instinct.v2a</td></tr>
+<tr><td>الثمن</td><td>مجاني</td></tr>
+<tr><td>SHA-256</td><td><code>6b588d18c9dae3a2d21db270050f6adf8ca660243f4615439d081b8775ea4ee7</code></td></tr>
+</table></section>
+
+<section id="faq"><h2>أسئلة كتعاود</h2>
+<details><summary>واش التطبيق آمن؟</summary><p>التطبيق ما عندو إذن الإنترنت، يعني ما يقدرش يصيفط شي حاجة من هاتفك. الإذن الوحيد لي كيطلب هو الكتابة فالتخزين على الإصدارات القديمة من أندرويد، باش يحفظ ملف MP3.</p></details>
+<details><summary>علاش Chrome كيعطيني تحذير؟</summary><p>أي ملف APK كيتحمل من خارج Google Play كيبان بتحذير فـ Chrome وأندرويد. هادشي عادي، وماشي معناه أن الملف فيه مشكل.</p></details>
+<details><summary>فين كنلقى ملف MP3؟</summary><p>فمجلد Music/VideoToAudio فذاكرة الهاتف، وكيبان فتطبيق الموسيقى أو مدير الملفات.</p></details>
+<details><summary>واش خاصني إنترنت؟</summary><p>غير باش تحمل التطبيق. من بعد التحويل كيتدار بلا إنترنت.</p></details>
+<details><summary>شنو الفيديوهات لي كيدعم؟</summary><p>التطبيق مبني لفيديوهات MP4 بصوت AAC، وتجرب مع فيديوهات ستيريو وفيديو ديال دقيقة. إلا فيديو ما تحولش، بلغنا على صفحة التواصل.</p></details>
+<details><summary>واش كاين إصدار iPhone؟</summary><p>لا، التطبيق خاص بأندرويد فقط.</p></details>
+</section>
+
+<section id="privacy"><h2>سياسة الخصوصية</h2>
+<div class="card" style="line-height:1.9">
+<p><b>آخر تحديث:</b> 30 نونبر 2026</p>
+<p><b>البيانات:</b> Mp4 to Mp3 ما كيجمع، ما كيخزن وما كيصيفط حتى شي معلومة شخصية.</p>
+<p><b>الإنترنت:</b> التطبيق ما كيطلبش إذن الإنترنت، كلشي كيتدار داخل الهاتف.</p>
+<p><b>الملفات:</b> التطبيق كيقرا الفيديو لي كتختار أنت وكيكتب ملف MP3 فمجلد Music/VideoToAudio.</p>
+<p><b>الإعلانات والتتبع:</b> ما كاينش.</p>
+<p><b>الموقع:</b> هاد الصفحة ما كتستعمل cookies ديالنا. الاستضافة عند GitHub Pages، وممكن عندهم سجلات تقنية حسب سياستهم.</p>
+<p><b>تغييرات:</b> أي تغيير فهاد السياسة غادي يتنشر فهاد الصفحة.</p>
+</div></section>
+
+<section id="contact"><h2>تواصل</h2>
+<p class="note">عندك مشكل ولا اقتراح؟ دير رسالة فصفحة المشاكل على GitHub: <a href="https://github.com/mp4tomp3app/mp4tomp3app.github.io/issues" rel="noopener">github.com/mp4tomp3app/mp4tomp3app.github.io/issues</a> (خاصك حساب GitHub مجاني).</p></section>
+</main>
+<footer>© 2026 Mp4 to Mp3 · الإصدار 1.0</footer>
+</body></html>
